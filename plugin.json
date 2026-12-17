@@ -1,0 +1,18 @@
+{
+  "name": "ai-seo-writer",
+  "displayName": "AI SEO Writer (AI-05) — Phân tích từ khóa và viết bài chuẩn SEO",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-seo-writer",
+  "homepage": "https://github.com/vbc-official/ai-seo-writer",
+  "description": "Phân tích từ khóa và viết bài chuẩn SEO. Dành cho Người viết nội dung.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Viết bài blog chuẩn SEO, bài pillar/cluster, bài review so sánh sản phẩm hoặc landing page chuyển đổi",
+    "Phân tích bộ từ khóa mục tiêu, phân loại Search Intent (Informational / Commercial / Transactional / Navigational) và đề xuất dàn ý H1/H2/H3",
+    "Tối ưu lại bài viết cũ đang tụt hạng: bổ sung thực thể (entities), tín hiệu E-E-A-T, FAQ schema và cấu trúc heading"
+  ]
+}
