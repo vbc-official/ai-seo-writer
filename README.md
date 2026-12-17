@@ -1,6 +1,6 @@
-# AI SEO Writer (`AI-05`)
+# AI SEO Writer
 
-> **Phân tích từ khóa và viết bài chuẩn SEO.** — Dành cho **Người viết nội dung** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Marketing, Writing`
+> **Phân tích từ khóa và viết bài chuẩn SEO.** - Dành cho **Người viết nội dung** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Marketing, Writing`
 
 Phân tích từ khóa và viết bài chuẩn SEO.
 
@@ -15,16 +15,12 @@ Phân tích từ khóa và viết bài chuẩn SEO.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Phân tích Search Intent & Gom nhóm từ khóa (Intent & Keyword Clustering)**
-2. **Thiết kế gói Metadata & Slug chuẩn SEO**
-3. **Xây dựng dàn ý H1/H2/H3 & Tín hiệu E-E-A-T**
-4. **Viết nội dung hoàn chỉnh chuẩn On-Page**
-5. **Bổ sung FAQ Schema & Kết bài chuyển đổi**
+1. Bảng phân bổ Search Intent & Định dạng ưu tiên
 
 ## Tài liệu bên trong
 
-- [skills/ai-seo-writer/SKILL.md](./skills/ai-seo-writer/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-seo-writer/references/templates.md](./skills/ai-seo-writer/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-seo-writer/SKILL.md](./skills/ai-seo-writer/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-seo-writer/references/templates.md](./skills/ai-seo-writer/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +42,5 @@ Chép thư mục `skills/ai-seo-writer/` vào thư mục skills tương ứng (`
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

@@ -35,10 +35,10 @@ Nếu người dùng chưa cung cấp đủ thông tin, chỉ hỏi tối đa 3 
 | Tham số | Bắt buộc | Mặc định thông minh (Smart Default) |
 | :--- | :--- | :--- |
 | Từ khóa chính (Primary Keyword) | Có | Nếu chỉ có chủ đề, đề xuất 1 từ khóa chính có volume/intent rõ nhất |
-| Bộ từ khóa phụ / LSI | Không | Tự suy diễn 5–8 từ khóa phụ và câu hỏi liên quan theo ngữ nghĩa |
+| Bộ từ khóa phụ / LSI | Không | Tự suy diễn 5-8 từ khóa phụ và câu hỏi liên quan theo ngữ nghĩa |
 | Search Intent mục tiêu | Không | Tự phân loại dựa trên từ khóa (ví dụ: "là gì/cách" → Informational; "top/so sánh" → Commercial; "mua/báo giá" → Transactional) |
 | Đối tượng độc giả & Ngành | Không | Người đọc phổ thông tại Việt Nam, giọng văn chuyên gia nhưng dễ hiểu |
-| Độ dài mục tiêu | Không | 1.200–1.800 từ cho bài Informational; 800–1.200 từ cho bài Transactional |
+| Độ dài mục tiêu | Không | 1.200-1.800 từ cho bài Informational; 800-1.200 từ cho bài Transactional |
 | Ngôn ngữ | Không | Tiếng Việt chuẩn, thuật ngữ chuyên ngành giữ tiếng Anh kèm giải thích |
 
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
@@ -47,7 +47,7 @@ Thực hiện tuần tự 5 bước sau cho mỗi yêu cầu:
 
 1. **Phân tích Search Intent & Gom nhóm từ khóa (Intent & Keyword Clustering)**
    - Xác định intent chính (Informational / Commercial / Transactional) và góc tiếp cận phù hợp nhất với kỳ vọng người tìm kiếm.
-   - Chia từ khóa thành 3 tầng: Từ khóa chính (1), Từ khóa phụ/biến thể (4–6), Từ khóa thực thể & câu hỏi dài (LSI/PAA).
+   - Chia từ khóa thành 3 tầng: Từ khóa chính (1), Từ khóa phụ/biến thể (4-6), Từ khóa thực thể & câu hỏi dài (LSI/PAA).
 2. **Thiết kế gói Metadata & Slug chuẩn SEO**
    - **URL Slug:** Ngắn gọn, không dấu, gạch nối, chứa từ khóa chính (≤ 5 từ).
    - **Meta Title:** ≤ 60 ký tự, đặt từ khóa chính gần đầu, có yếu tố kích thích CTR (con số, năm hiện tại, lợi ích rõ ràng).
@@ -58,11 +58,11 @@ Thực hiện tuần tự 5 bước sau cho mỗi yêu cầu:
    - Lồng ghép **E-E-A-T** (Experience, Expertise, Authoritativeness, Trustworthiness): chèn chỗ đánh dấu trải nghiệm thực tế `[Ví dụ thực tế]`, số liệu có nguồn, hoặc checklist kiểm chứng.
 4. **Viết nội dung hoàn chỉnh chuẩn On-Page**
    - **Mở bài (Sapo ≤ 120 từ):** Đi thẳng vào vấn đề (hook), xác nhận nỗi đau/nhu cầu và xuất hiện từ khóa chính trong 100 từ đầu tiên.
-   - **Thân bài:** Đoạn văn ngắn (2–4 dòng), ưu tiên bullet list, bảng so sánh, in đậm ý chính; mật độ từ khóa chính tự nhiên (0.8%–1.5%), không nhồi nhét.
-   - **Internal Linking:** Đề xuất 3–5 anchor text tự nhiên trỏ tới bài viết liên quan trong cụm chủ đề (topic cluster).
+   - **Thân bài:** Đoạn văn ngắn (2-4 dòng), ưu tiên bullet list, bảng so sánh, in đậm ý chính; mật độ từ khóa chính tự nhiên (0.8%-1.5%), không nhồi nhét.
+   - **Internal Linking:** Đề xuất 3-5 anchor text tự nhiên trỏ tới bài viết liên quan trong cụm chủ đề (topic cluster).
 5. **Bổ sung FAQ Schema & Kết bài chuyển đổi**
-   - Tạo 3–5 câu hỏi thường gặp (FAQ) sát với truy vấn "People Also Ask", trả lời súc tích 40–60 từ/câu để tối ưu Featured Snippet và FAQPage JSON-LD.
-   - Kết bài tóm tắt 2–3 điểm đắt giá kèm CTA phù hợp với giai đoạn phễu.
+   - Tạo 3-5 câu hỏi thường gặp (FAQ) sát với truy vấn "People Also Ask", trả lời súc tích 40-60 từ/câu để tối ưu Featured Snippet và FAQPage JSON-LD.
+   - Kết bài tóm tắt 2-3 điểm đắt giá kèm CTA phù hợp với giai đoạn phễu.
 
 ### Bảng phân bổ Search Intent & Định dạng ưu tiên
 | Search Intent | Dấu hiệu từ khóa | Định dạng bài viết tối ưu | CTA gợi ý |
@@ -75,14 +75,14 @@ Thực hiện tuần tự 5 bước sau cho mỗi yêu cầu:
 
 Trình bày đầu ra theo đúng thứ tự 4 khối sau để người dùng copy thẳng vào CMS:
 
-1. **Khối 1 — SEO Metadata & Intent Brief**
+1. **Khối 1 - SEO Metadata & Intent Brief**
    - Search Intent, Keyword Cluster (Chính / Phụ / LSI), URL Slug, Meta Title (kèm số ký tự), Meta Description (kèm số ký tự).
-2. **Khối 2 — Dàn ý chuẩn (Outline Preview)**
+2. **Khối 2 - Dàn ý chuẩn (Outline Preview)**
    - Cây heading `H1 -> H2 -> H3` giúp người dùng duyệt nhanh logic trước khi đọc chi tiết.
-3. **Khối 3 — Bài viết hoàn chỉnh (Full SEO Article)**
+3. **Khối 3 - Bài viết hoàn chỉnh (Full SEO Article)**
    - Định dạng Markdown sạch, có Sapo, các mục H2/H3, bảng biểu (nếu hợp lý), vị trí gợi ý ảnh + Alt text chứa từ khóa, và gợi ý Internal Link.
-4. **Khối 4 — FAQ & Dữ liệu có cấu trúc**
-   - 3–5 cặp Q&A chuẩn snippet (kèm khung JSON-LD `FAQPage` nếu người dùng xuất bản web).
+4. **Khối 4 - FAQ & Dữ liệu có cấu trúc**
+   - 3-5 cặp Q&A chuẩn snippet (kèm khung JSON-LD `FAQPage` nếu người dùng xuất bản web).
 
 ## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
 
