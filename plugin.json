@@ -1,6 +1,6 @@
 {
   "name": "ai-seo-writer",
-  "displayName": "AI SEO Writer - Phân tích từ khóa và viết bài chuẩn SEO",
+  "displayName": "AI SEO Writer - Analyze keywords and write SEO-optimized articles | Phân tích từ khóa và viết bài chuẩn SEO",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-seo-writer",
   "homepage": "https://github.com/vbc-official/ai-seo-writer",
-  "description": "Phân tích từ khóa và viết bài chuẩn SEO. Dành cho Người viết nội dung.",
+  "description": "Analyze keywords and write SEO-optimized articles. Phân tích từ khóa và viết bài chuẩn SEO. Target: Content Writers / Người viết nội dung.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Viết bài blog chuẩn SEO, bài pillar/cluster, bài review so sánh sản phẩm hoặc landing page chuyển đổi",

@@ -16,6 +16,8 @@ metadata:
 
 # AI SEO Writer
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill chuyên sâu giúp người viết nội dung, SEO Specialist và Content Marketer biến từ khóa thô thành bài viết chuẩn SEO có khả năng lên top bền vững. Kết hợp phân loại search intent, gom nhóm từ khóa (keyword clustering), khung E-E-A-T và tối ưu on-page toàn diện.
 
 ## Khi nào kích hoạt (When to Use)
