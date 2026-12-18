@@ -1,17 +1,7 @@
 ---
 name: ai-seo-writer
-description: Phân tích từ khóa theo search intent, lập dàn ý H1/H2/H3 chuẩn E-E-A-T và viết bài chuẩn SEO hoàn chỉnh kèm Meta Title, Meta Description, internal link và FAQ schema.
-metadata:
-  code: AI-05
-  title: "AI SEO Writer"
-  group: "Tiềm năng"
-  priority: null
-  target_users: "Người viết nội dung"
-  menu_categories:
-    - "Popular"
-    - "Marketing"
-    - "Writing"
-  version: "1.0.0"
+description: >-
+  Use when applying AI SEO Writer: Phân tích từ khóa theo search intent, lập dàn ý H1/H2/H3 chuẩn E-E-A-T và viết bài chuẩn SEO hoàn chỉnh kèm Meta Title, Meta Description, internal link và FAQ schema.
 ---
 
 # AI SEO Writer
