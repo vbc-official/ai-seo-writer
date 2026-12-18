@@ -1,7 +1,7 @@
 ---
 name: ai-seo-writer
 description: >-
-  Use when applying AI SEO Writer: Phân tích từ khóa theo search intent, lập dàn ý H1/H2/H3 chuẩn E-E-A-T và viết bài chuẩn SEO hoàn chỉnh kèm Meta Title, Meta Description, internal link và FAQ schema.
+  Use when you need to analyze keywords and write SEO-optimized articles | Kích hoạt khi cần phân tích từ khóa và viết bài chuẩn SEO.
 ---
 
 # AI SEO Writer

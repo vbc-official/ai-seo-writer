@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-seo-writer",
   "homepage": "https://github.com/vbc-official",
-  "description": "Analyze keywords and write SEO-optimized articles. Phân tích từ khóa và viết bài chuẩn SEO. Target: Content Writers / Người viết nội dung.",
+  "description": "Analyze keywords and write SEO-optimized articles | Phân tích từ khóa và viết bài chuẩn SEO",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Viết bài blog chuẩn SEO, bài pillar/cluster, bài review so sánh sản phẩm hoặc landing page chuyển đổi",

@@ -51,6 +51,14 @@ Copy `skills/ai-seo-writer/` into `~/.gemini/config/skills/`, `~/.claude/skills/
 - *"Phân tích bộ từ khóa mục tiêu, phân loại Search Intent (Informational / Commercial / Transactional / Navigational) và đề xuất dàn ý H1/H2/H3"*
 - *"Tối ưu lại bài viết cũ đang tụt hạng: bổ sung thực thể (entities), tín hiệu E-E-A-T, FAQ schema và cấu trúc heading"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Analyze keywords and write SEO-optimized articles
+- **Target Audience:** Content Writers
+- **Operating Manual:** See [skills/ai-seo-writer/SKILL.md](./skills/ai-seo-writer/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-seo-writer to analyze keywords and write SEO-optimized articles."*
+
 ---
 
 ## License / Giấy phép
